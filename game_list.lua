@@ -1,21 +1,5 @@
 --[[
-	Yen hub: the games the hub supports.
 
-	One line per game:
-	    [game id] = { Name = "the game's name", File = "<where its features come from>" },
-
-	File can be:
-	  yen://<name>                fetched from the Yen auth server (authenticated, encrypted,
-	                              watermarked) — the loader uses the player's key. <name> is the
-	                              server payload name (private/auth-server/payloads/<name>.lua).
-	  an https link / Luarmor id  downloaded directly (loadstring(game:HttpGet(...))), as before.
-
-	A game with free / paid / VIP files lists Files = { free = ..., paid = ..., vip = ... } instead
-	of File: the free hub loads free, the paid hub paid, the VIP hub vip (each falls back to the
-	tier below it). The server gives a free key the _free file only.
-
-	game id   the number in the game's link: roblox.com/games/THIS NUMBER/the-name
-	          (a game made of several places can be listed once, under its universe id)
 ]]
 
 return {
