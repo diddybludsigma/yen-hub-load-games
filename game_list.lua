@@ -1,10 +1,5 @@
---[[
-
-]]
-
 return {
 	[7529591378] = { Name = "Practical Basketball", Files = { free = "yen://pb_free", paid = "yen://pb_paid", vip = "yen://pb_vip" } },
-	-- (STAND OUT's free file is not on the server yet: the free hub still takes File, the old Luarmor one)
 	[8172250815] = { Name = "STAND OUT", Files = { paid = "yen://standout_paid", vip = "yen://standout_vip" }, File = "https://api.luarmor.net/files/v4/loaders/25eb6e31d5c9b821819a62fe0a3d319a.lua" },
 	[10773025436] = { Name = "Link Start", Files = { free = "yen://linkstart_free", paid = "yen://linkstart_paid", vip = "yen://linkstart_vip" } },
 	[127888232241302] = { Name = "Anime Pixel Legends", File = "yen://apl" },
