@@ -37,4 +37,5 @@ return {
 	[8307114974] = { Name = "Operation One", File = "yen://operationone" },
 	[578392296] = { Name = "ABA", File = "yen://aba" },
 	[10773435967] = { Name = "Shinobi Origins", Files = { free = "yen://shinobi_free", paid = "yen://shinobi_paid", vip = "yen://shinobi_vip" } },
+	[10776127191] = { Name = "the titan game", Files = { free = "yen://titan_free", paid = "yen://titan_paid", vip = "yen://titan_vip" } },
 }
