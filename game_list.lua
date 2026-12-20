@@ -36,4 +36,5 @@ return {
 	[10112019404] = { Name = "KILLSTREAK", File = "yen://killstreak" },
 	[8307114974] = { Name = "Operation One", File = "yen://operationone" },
 	[578392296] = { Name = "ABA", File = "yen://aba" },
+	[10773435967] = { Name = "Shinobi Origins", Files = { free = "yen://shinobi_free", paid = "yen://shinobi_paid", vip = "yen://shinobi_vip" } },
 }
