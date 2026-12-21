@@ -18,4 +18,5 @@ return {
 	[10773435967] = { Name = "Shinobi Origins", Files = { free = "yen://shinobi_free", paid = "yen://shinobi_paid", vip = "yen://shinobi_vip" } },
 	[10776127191] = { Name = "the titan game", Files = { free = "yen://titan_free", paid = "yen://titan_paid", vip = "yen://titan_vip" } },
 	[4658598196] = { Name = "Attack on Titan Revolution", File = "yen://aotr" },
+	[4127666953] = { Name = "Demon Hunter", Files = { free = "yen://demonhunter_free", paid = "yen://demonhunter_paid", vip = "yen://demonhunter_vip" } },
 }
