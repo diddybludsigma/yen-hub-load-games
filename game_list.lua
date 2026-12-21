@@ -8,7 +8,7 @@ return {
 	[70803400418867] = { Name = "Wreck the Nexus", File = "yen://boba" },
 	[99091426940506] = { Name = "Wreck the Nexus", File = "yen://boba" },
 	[1537690962] = { Name = "Bee Swarm Simulator", File = "yen://bss" },
-	[10779272649] = { Name = "Ninja Civilization", File = "yen://nciv" },
+	[10779272649] = { Name = "Ninja Civilization", Files = { free = "yen://nciv_free", paid = "yen://nciv_paid", vip = "yen://nciv_vip" } },
 	[9936837729] = { Name = "Anímon", File = "yen://animon" },
 	[5750914919] = { Name = "Fisch", File = "yen://fisch" },
 	[10771959469] = { Name = "CALAMITY", Files = { free = "yen://calamity_free", paid = "yen://calamity_paid", vip = "yen://calamity_vip" } },
