@@ -20,4 +20,5 @@ return {
 	[4658598196] = { Name = "Attack on Titan Revolution", File = "yen://aotr" },
 	[4127666953] = { Name = "Demon Hunter", Files = { free = "yen://demonhunter_free", paid = "yen://demonhunter_paid", vip = "yen://demonhunter_vip" } },
 	[10778875696] = { Name = "Rob Rush", Files = { free = "yen://robrush_free", paid = "yen://robrush_paid", vip = "yen://robrush_vip" } },
+	[10769552054] = { Name = "Urban Reload", File = "yen://urbanreload" },
 }
