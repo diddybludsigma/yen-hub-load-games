@@ -23,4 +23,5 @@ return {
 	[10769552054] = { Name = "Urban Reload", File = "yen://urbanreload" },
 	[10771447228] = { Name = "Pixel Shinobi", Files = { free = "yen://pixelshinobi_free", paid = "yen://pixelshinobi_paid", vip = "yen://pixelshinobi_vip" } },
 	[10787169938] = { Name = "Jujutsu Civilization", Files = { free = "yen://jciv_free", paid = "yen://jciv_paid", vip = "yen://jciv_vip" } },
+	[10784089451] = { Name = "Space Civilization", Files = { free = "yen://spaceciv_free", paid = "yen://spaceciv_paid", vip = "yen://spaceciv_vip" } },
 }
