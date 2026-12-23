@@ -27,4 +27,5 @@ return {
 	[10066492989] = { Name = "Eleons", Files = { free = "yen://eleons_free", paid = "yen://eleons_paid", vip = "yen://eleons_vip" } },
 	[9996328924] = { Name = "Blade Odyssey", Files = { free = "yen://bladeodyssey_free", paid = "yen://bladeodyssey_paid", vip = "yen://bladeodyssey_vip" } },
 	[9490900962] = { Name = "Fish Hatchery", Files = { free = "yen://fishhatchery_free", paid = "yen://fishhatchery_paid", vip = "yen://fishhatchery_vip" } },
+	[9926275858] = { Name = "Grimwilds", Files = { free = "yen://grimwilds_free", paid = "yen://grimwilds_paid", vip = "yen://grimwilds_vip" } },
 }
