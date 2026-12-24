@@ -1,6 +1,6 @@
 return {
 	[7529591378] = { Name = "Practical Basketball", Files = { free = "yen://pb_free", paid = "yen://pb_paid", vip = "yen://pb_vip" } },
-	[8172250815] = { Name = "STAND OUT", Files = { paid = "yen://standout_paid", vip = "yen://standout_vip" }, File = "https://api.luarmor.net/files/v4/loaders/25eb6e31d5c9b821819a62fe0a3d319a.lua" },
+	[8172250815] = { Name = "STAND OUT", Files = { free = "yen://standout_free", paid = "yen://standout_paid", vip = "yen://standout_vip" } },
 	[10773025436] = { Name = "Link Start", Files = { free = "yen://linkstart_free", paid = "yen://linkstart_paid", vip = "yen://linkstart_vip" } },
 	[127888232241302] = { Name = "Anime Pixel Legends", File = "yen://apl" },
 	[2202352383] = { Name = "Super Power Training Simulator", File = "yen://spts" },
