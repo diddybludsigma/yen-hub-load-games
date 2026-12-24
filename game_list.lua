@@ -32,6 +32,7 @@ return {
 	[10773229738] = { Name = "Basketball Duels", Files = { free = "yen://bballduels_free", paid = "yen://bballduels_paid", vip = "yen://bballduels_vip" } },
 	[10740316645] = { Name = "My Anime Mine", Files = { free = "yen://animemine_free", paid = "yen://animemine_paid", vip = "yen://animemine_vip" } },
 	[10712893823] = { Name = "RENPO", Files = { free = "yen://renpo_free", paid = "yen://renpo_paid", vip = "yen://renpo_vip" } },
+	[10775510971] = { Name = "Fish Evolve", Files = { free = "yen://fishevolve_free", paid = "yen://fishevolve_paid", vip = "yen://fishevolve_vip" } },
 	[10785768298] = { Name = "Deep Ice Fishing", Files = { free = "yen://deepicefishing_free", paid = "yen://deepicefishing_paid", vip = "yen://deepicefishing_vip" } },
 	[10310616158] = { Name = "Tale of Cultivation", Files = { free = "yen://talecultivation_free", paid = "yen://talecultivation_paid", vip = "yen://talecultivation_vip" } },
 	[10774390879] = { Name = "Roll Knights to Fight", Files = { free = "yen://rollknights_free", paid = "yen://rollknights_paid", vip = "yen://rollknights_vip" } },
