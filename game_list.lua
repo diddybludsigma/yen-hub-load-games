@@ -29,4 +29,5 @@ return {
 	[9490900962] = { Name = "Fish Hatchery", Files = { free = "yen://fishhatchery_free", paid = "yen://fishhatchery_paid", vip = "yen://fishhatchery_vip" } },
 	[9926275858] = { Name = "Grimwilds", Files = { free = "yen://grimwilds_free", paid = "yen://grimwilds_paid", vip = "yen://grimwilds_vip" } },
 	[10776109999] = { Name = "Pixel Odyssey", Files = { free = "yen://pixelodyssey_free", paid = "yen://pixelodyssey_paid", vip = "yen://pixelodyssey_vip" } },
+	[10773229738] = { Name = "Basketball Duels", Files = { free = "yen://bballduels_free", paid = "yen://bballduels_paid", vip = "yen://bballduels_vip" } },
 }
