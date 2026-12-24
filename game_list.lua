@@ -30,4 +30,6 @@ return {
 	[9926275858] = { Name = "Grimwilds", Files = { free = "yen://grimwilds_free", paid = "yen://grimwilds_paid", vip = "yen://grimwilds_vip" } },
 	[10776109999] = { Name = "Pixel Odyssey", Files = { free = "yen://pixelodyssey_free", paid = "yen://pixelodyssey_paid", vip = "yen://pixelodyssey_vip" } },
 	[10773229738] = { Name = "Basketball Duels", Files = { free = "yen://bballduels_free", paid = "yen://bballduels_paid", vip = "yen://bballduels_vip" } },
+	[10740316645] = { Name = "My Anime Mine", Files = { free = "yen://animemine_free", paid = "yen://animemine_paid", vip = "yen://animemine_vip" } },
+	[10712893823] = { Name = "RENPO", Files = { free = "yen://renpo_free", paid = "yen://renpo_paid", vip = "yen://renpo_vip" } },
 }
