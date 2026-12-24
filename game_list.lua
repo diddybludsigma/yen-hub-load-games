@@ -32,4 +32,5 @@ return {
 	[10773229738] = { Name = "Basketball Duels", Files = { free = "yen://bballduels_free", paid = "yen://bballduels_paid", vip = "yen://bballduels_vip" } },
 	[10740316645] = { Name = "My Anime Mine", Files = { free = "yen://animemine_free", paid = "yen://animemine_paid", vip = "yen://animemine_vip" } },
 	[10712893823] = { Name = "RENPO", Files = { free = "yen://renpo_free", paid = "yen://renpo_paid", vip = "yen://renpo_vip" } },
+	[10774189829] = { Name = "Football Superstar", Files = { free = "yen://footballsuperstar_free", paid = "yen://footballsuperstar_paid", vip = "yen://footballsuperstar_vip" } },
 }
