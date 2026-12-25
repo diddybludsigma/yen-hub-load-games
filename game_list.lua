@@ -34,6 +34,7 @@ return {
 	[10712893823] = { Name = "RENPO", Files = { free = "yen://renpo_free", paid = "yen://renpo_paid", vip = "yen://renpo_vip" } },
 	[10775510971] = { Name = "Fish Evolve", Files = { free = "yen://fishevolve_free", paid = "yen://fishevolve_paid", vip = "yen://fishevolve_vip" } },
 	[5914507672] = { Name = "Four Blues", Files = { free = "yen://fourblues_free", paid = "yen://fourblues_paid", vip = "yen://fourblues_vip" } },
+	[1663370770] = { Name = "Mighty Omega", Files = { free = "yen://mightyomega_free", paid = "yen://mightyomega_paid", vip = "yen://mightyomega_vip" } },
 	[10785768298] = { Name = "Deep Ice Fishing", Files = { free = "yen://deepicefishing_free", paid = "yen://deepicefishing_paid", vip = "yen://deepicefishing_vip" } },
 	[10310616158] = { Name = "Tale of Cultivation", Files = { free = "yen://talecultivation_free", paid = "yen://talecultivation_paid", vip = "yen://talecultivation_vip" } },
 	[10774390879] = { Name = "Roll Knights to Fight", Files = { free = "yen://rollknights_free", paid = "yen://rollknights_paid", vip = "yen://rollknights_vip" } },
