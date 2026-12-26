@@ -39,6 +39,7 @@ return {
 	[10766075166] = { Name = "Ascendia Online", Files = { free = "yen://ascendia_free", paid = "yen://ascendia_paid", vip = "yen://ascendia_vip" } },
 	[4096039463] = { Name = "Attack on Titan: Freedom War", Files = { free = "yen://aotfw_free", paid = "yen://aotfw_paid", vip = "yen://aotfw_vip" } },
 	[10658258369] = { Name = "SuperNations", Files = { free = "yen://supernations_free", paid = "yen://supernations_paid", vip = "yen://supernations_vip" } },
+	[90860273650968] = { Name = "Street to Pro", Files = { free = "yen://streettopro_free", paid = "yen://streettopro_paid", vip = "yen://streettopro_vip" } },
 	[10785768298] = { Name = "Deep Ice Fishing", Files = { free = "yen://deepicefishing_free", paid = "yen://deepicefishing_paid", vip = "yen://deepicefishing_vip" } },
 	[10310616158] = { Name = "Tale of Cultivation", Files = { free = "yen://talecultivation_free", paid = "yen://talecultivation_paid", vip = "yen://talecultivation_vip" } },
 	[10774390879] = { Name = "Roll Knights to Fight", Files = { free = "yen://rollknights_free", paid = "yen://rollknights_paid", vip = "yen://rollknights_vip" } },
