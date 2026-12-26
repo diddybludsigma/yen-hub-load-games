@@ -41,6 +41,7 @@ return {
 	[10658258369] = { Name = "SuperNations", Files = { free = "yen://supernations_free", paid = "yen://supernations_paid", vip = "yen://supernations_vip" } },
 	[90860273650968] = { Name = "Street to Pro", Files = { free = "yen://streettopro_free", paid = "yen://streettopro_paid", vip = "yen://streettopro_vip" } },
 	[10775456070] = { Name = "Fated Realms", Files = { free = "yen://fatedrealms_free", paid = "yen://fatedrealms_paid", vip = "yen://fatedrealms_vip" } },
+	[10764919943] = { Name = "Fantasy Civilizations", Files = { free = "yen://fantasyciv_free", paid = "yen://fantasyciv_paid", vip = "yen://fantasyciv_vip" } },
 	[10785768298] = { Name = "Deep Ice Fishing", Files = { free = "yen://deepicefishing_free", paid = "yen://deepicefishing_paid", vip = "yen://deepicefishing_vip" } },
 	[10310616158] = { Name = "Tale of Cultivation", Files = { free = "yen://talecultivation_free", paid = "yen://talecultivation_paid", vip = "yen://talecultivation_vip" } },
 	[10774390879] = { Name = "Roll Knights to Fight", Files = { free = "yen://rollknights_free", paid = "yen://rollknights_paid", vip = "yen://rollknights_vip" } },
