@@ -48,6 +48,7 @@ return {
 	[6490954291] = { Name = "Ghoul://RE", Files = { free = "yen://ghoulre_free", paid = "yen://ghoulre_paid", vip = "yen://ghoulre_vip" } },
 	[10786371548] = { Name = "Fight 100 Ragdolls", Files = { free = "yen://ragdolls_free", paid = "yen://ragdolls_paid", vip = "yen://ragdolls_vip" } },
 	[10772520837] = { Name = "Pixel Survivors Nocturne", Files = { free = "yen://pixelsurvivors_free", paid = "yen://pixelsurvivors_paid", vip = "yen://pixelsurvivors_vip" } },
+	[10766113101] = { Name = "Blacksmith", Files = { free = "yen://blacksmith_free", paid = "yen://blacksmith_paid", vip = "yen://blacksmith_vip" } },
 	[10771760371] = { Name = "Be a Boxing Legend", Files = { free = "yen://boxinglegend_free", paid = "yen://boxinglegend_paid", vip = "yen://boxinglegend_vip" } },
 	[10785768298] = { Name = "Deep Ice Fishing", Files = { free = "yen://deepicefishing_free", paid = "yen://deepicefishing_paid", vip = "yen://deepicefishing_vip" } },
 	[10310616158] = { Name = "Tale of Cultivation", Files = { free = "yen://talecultivation_free", paid = "yen://talecultivation_paid", vip = "yen://talecultivation_vip" } },
