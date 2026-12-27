@@ -46,6 +46,7 @@ return {
 	[10779360808] = { Name = "Hoop For NBA Stars", Files = { free = "yen://hoopnba_free", paid = "yen://hoopnba_paid", vip = "yen://hoopnba_vip" } },
 	[10774948213] = { Name = "Zombie Castle Defense", Files = { free = "yen://zombiecastle_free", paid = "yen://zombiecastle_paid", vip = "yen://zombiecastle_vip" } },
 	[6490954291] = { Name = "Ghoul://RE", Files = { free = "yen://ghoulre_free", paid = "yen://ghoulre_paid", vip = "yen://ghoulre_vip" } },
+	[10786371548] = { Name = "Fight 100 Ragdolls", Files = { free = "yen://ragdolls_free", paid = "yen://ragdolls_paid", vip = "yen://ragdolls_vip" } },
 	[10785768298] = { Name = "Deep Ice Fishing", Files = { free = "yen://deepicefishing_free", paid = "yen://deepicefishing_paid", vip = "yen://deepicefishing_vip" } },
 	[10310616158] = { Name = "Tale of Cultivation", Files = { free = "yen://talecultivation_free", paid = "yen://talecultivation_paid", vip = "yen://talecultivation_vip" } },
 	[10774390879] = { Name = "Roll Knights to Fight", Files = { free = "yen://rollknights_free", paid = "yen://rollknights_paid", vip = "yen://rollknights_vip" } },
